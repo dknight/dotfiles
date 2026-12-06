@@ -173,7 +173,16 @@ vim.opt.rtp:prepend(lazypath)
 -- Plugins
 --------------------------------------------------------------------------
 local plugins = {
-	-- "github/copilot.vim",
+	{
+		"github/copilot.vim",
+		config = function()
+			vim.g.copilot_filetypes = {
+				lua = false,
+				asm_ca65 = false,
+				['*'] = true,
+			}
+		end,
+	},
 	"L3MON4D3/LuaSnip",
 	"tpope/vim-commentary",
 	"tpope/vim-surround",
