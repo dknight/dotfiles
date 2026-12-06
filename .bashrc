@@ -1,4 +1,5 @@
 # ======== GLOBALS ========
+export SSH_AUTH_SOCK="/run/user/$(id -u)/gcr/ssh"
 export SERVER_IP=`hostname -I` # for browser sync
 export JAVA_HOME=/usr/lib/jvm/java-latest-openjdk
 export LUA_PATH="/usr/share/lua/5.4/?.lua;/usr/share/lua/5.4/?/init.lua;/usr/lib64/lua/5.4/?.lua;/usr/lib64/lua/5.4/?/init.lua;./?.lua;./?/init.lua;/home/xdkn1ght/.luarocks/share/lua/5.4/?.lua;/home/xdkn1ght/.luarocks/share/lua/5.4/?/init.lua;/usr/local/share/lua/5.4/?.lua;/usr/local/share/lua/5.4/?/init.lua"
