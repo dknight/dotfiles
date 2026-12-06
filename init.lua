@@ -173,6 +173,7 @@ vim.opt.rtp:prepend(lazypath)
 -- Plugins
 --------------------------------------------------------------------------
 local plugins = {
+	-- "github/copilot.vim",
 	"L3MON4D3/LuaSnip",
 	"tpope/vim-commentary",
 	"tpope/vim-surround",
@@ -233,8 +234,8 @@ local plugins = {
 		name = "nes.nvim",
 		opts = {
 			-- emulator = "Mesen",
-			use_make = true,
 			emulator = "fceux",
+			use_make = true,
 			run_key = "<F4>",
 			run_debug_key = "<F5>",
 			build_key = "<F6>",
